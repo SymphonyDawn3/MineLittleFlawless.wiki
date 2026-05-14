@@ -4,4 +4,4 @@ Twilight Sparkle is a purple unicorn and the main protagonist of *Tamers12345's*
 
 Twilight will seek out and **eat books** as her primary food source, making her both an endearing companion and a mild hazard to any well-stocked library you might build nearby.
 
-When bred with **Trixie**, the two will produce a **Flawless Sparklemoon**
+When bred with **Trixie**, the two will produce a **Flawless Sparklemoon**!
