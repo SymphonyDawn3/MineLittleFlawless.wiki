@@ -1,7 +1,7 @@
 # Marionette Lulamoon
 
 ## Appearance
-Marionette has two forms of appearance. She can be seen as either masked or unmasked.
+Marionette has two forms of appearance. She can be seen as either masked or unmasked. However, the unmasked version cannot be yet seen in normal gameplay. However, an update to see the unmasked version is planned.
 
 ### Masked
 <img width="457" height="611" alt="marionette-masked-isometric" src="https://github.com/user-attachments/assets/2e2577ab-810a-470a-ab27-6e458c3345d8" />
